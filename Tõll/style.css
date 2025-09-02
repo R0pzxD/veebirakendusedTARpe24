@@ -1,0 +1,41 @@
+h1{
+    background-color: aquamarine; /*tausta värv*/
+    color: bisque; /*teksti värv*/
+
+}
+header, footer{
+    font-family: "Baskerville Old Face";
+    font-size: large;
+    width: 60%;
+    border: 6px solid grey; /*dashed, dotted, double*/
+    background-color: aquamarine;
+    border-radius: 120px;
+    padding:1%; /*vahe teksti ja piiri vahel*/
+}
+nav ul{
+    list-style-type: none;
+    text-align: center; /*teksti joondamine keskel*/
+    margin: 2%;
+    padding: 0;
+    background-color: aquamarine;
+}
+nav li {
+    float: left;
+    padding: 1%;
+}
+main {
+    margin: 50px;
+    padding: 1%;
+}
+nav a:hover{ /*link fookuses*/
+    background-color: grey;
+}
+nav li a{
+    font-family: "Baskerville Old Face";
+    font-size: large;
+    text-decoration: none;
+    border-left: 1pt solid blue;
+    border-bottom: 1pt solid blue;
+    padding: 10px;
+    border-radius: 10px;
+}
